@@ -365,7 +365,7 @@ Typical performance on modern hardware: ~500 MB/s
 
 ## License
 
-Public domain or MIT (choose as appropriate for your repository)
+See [LICENSE](LICENSE).
 
 ## Contributing
 
